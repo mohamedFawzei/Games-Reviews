@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- font awesome -->
+    <link rel="stylesheet" href="Styles/all.min.css" />
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="Styles/bootstrap.min.css" />
+    <!-- main css file -->
+    <link rel="stylesheet" href="Styles/index.css" />
+  </head>
+  <body class="main-font bg-main-color">
+    <!-- S Nav  -->
+    <div class="img-wraper">
+      <img src="Sources/images/wraper.png" alt="" class="w-100 wraper" />
+    </div>
+    <nav
+      class="navbar navbar-expand-lg nav-bg-color rounded-4 shadow-lg z-3 myText-white mx-auto myText-white"
+      id="mainNav"
+    >
+      <div class="container-fluid px-4">
+        <div class="logo-container d-flex align-items-center">
+          <img src="Sources/images/logo-sm.png" alt="logo" class="logo me-2" />
+          <a
+            class="navbar-brand text-uppercase fs-20px fw-bold myText-white"
+            href="index.html"
+            >Game Reviews</a
+          >
+        </div>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul
+            class="navbar-nav ms-auto mb-2 mb-lg-0 text-uppercase fs-12px fw-bold"
+          >
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">mmorpg</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">shooter</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">sailing</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">permadeath</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">superhero</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">pixel</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- E Nav  -->
+    <!-- S Cards -->
+    <section id="cards" class="games mt-5 pt-4">
+      <div class="container">
+        <div class="row g-4" id="gameData"></div>
+      </div>
+    </section>
+    <section id="details" class="details d-none myText-white">
+      <div class="container">
+        <div
+          class="header d-flex justify-content-between align-items-center myText-white py-4"
+        >
+          <h1 class="fw-bold">Details Game</h1>
+          <button class="btn-close btn-close-white" id="btnClose"></button>
+        </div>
+        <div
+          class="row justify-content-center g-4 myText-white"
+          id="detailsContent"
+        ></div>
+      </div>
+    </section>
+    <div
+      id="loading"
+      class="d-none position-fixed top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center bg-dark"
+      style="z-index: 9999"
+    >
+      <img
+        src="Sources/images/logo-sm.png"
+        alt="Loading..."
+        class="loading-logo"
+      />
+    </div>
+    <!-- E Cards -->
+    <!-- Gsap -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <!-- bootstrap -->
+    <script src="Scripts/bootstrap.bundle.min.js"></script>
+    <!-- main js file -->
+    <script src="Scripts/main.js" type="module"></script>
+  </body>
+</html>
